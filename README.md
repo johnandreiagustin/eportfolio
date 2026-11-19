@@ -7,7 +7,7 @@
 [![Start Window](https://img.shields.io/badge/Availability-Dec_1,_2026_--_Jan_16,_2027-06b6d4?style=for-the-badge&logo=calendar&logoColor=white)](#-internship-details--availability)
 [![Work Setup](https://img.shields.io/badge/Work_Setup-Remote_%7C_Hybrid_%7C_Onsite-8b5cf6?style=for-the-badge&logo=homeassistant&logoColor=white)](#-location--work-setup)
 
-[🌐 View Live ePortfolio](https://drei-nitsu.github.io/eportfolio/) &bull; [💼 LinkedIn](https://linkedin.com/in/john-andrei-agustin-143b79386) &bull; [🐙 GitHub](https://github.com/Drei-Nitsu) &bull; [📧 Email Me](mailto:johnandreiagustin12@gmail.com)
+[🌐 View Live ePortfolio](https://johnandreiagustin.github.io/eportfolio/) &bull; [💼 LinkedIn](https://linkedin.com/in/john-andrei-agustin-143b79386) &bull; [🐙 GitHub](https://github.com/johnandreiagustin) &bull; [📧 Email Me](mailto:johnandreiagustin12@gmail.com)
 
 </div>
 
@@ -84,7 +84,7 @@ Version Control    : Git, GitHub (branching, pull requests, commit history track
 
 ## 🏆 Verified Technical Certifications (5 Total)
 
-All certificates are viewable in high-resolution directly in the [live ePortfolio](https://drei-nitsu.github.io/eportfolio/#certifications):
+All certificates are viewable in high-resolution directly in the [live ePortfolio](https://johnandreiagustin.github.io/eportfolio/#certifications):
 
 1. 🐍 **Python Essentials 1** &mdash; *Cisco Networking Academy* (Issued March 24, 2026)
 2. 🐍 **Python Essentials 2** &mdash; *Cisco Networking Academy* (Issued April 14, 2026)
@@ -108,7 +108,7 @@ To run this portfolio locally on your machine:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Drei-Nitsu/eportfolio.git
+git clone https://github.com/johnandreiagustin/eportfolio.git
 
 # 2. Navigate into the directory
 cd eportfolio
@@ -130,7 +130,7 @@ I welcome discussions for QA internship openings, technical assessments, and int
 
 * 📧 **Email:** [johnandreiagustin12@gmail.com](mailto:johnandreiagustin12@gmail.com)
 * 💼 **LinkedIn:** [linkedin.com/in/john-andrei-agustin-143b79386](https://linkedin.com/in/john-andrei-agustin-143b79386)
-* 🐙 **GitHub:** [@Drei-Nitsu](https://github.com/Drei-Nitsu)
+* 🐙 **GitHub:** [@johnandreiagustin](https://github.com/johnandreiagustin)
 * 📍 **Location:** Talisay / Lipa City, Batangas, Philippines
 
 ---

@@ -197,7 +197,7 @@ export default function QAEngineerView() {
 
           <div className="flex items-center gap-3">
             <a
-              href="https://github.com/Drei-Nitsu"
+              href="https://github.com/johnandreiagustin"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-slate-900 border border-slate-700 hover:border-emerald-500/50 text-slate-300 hover:text-white text-xs font-mono transition-colors"
@@ -669,8 +669,8 @@ export default function QAEngineerView() {
               <div><strong className="text-emerald-400">Target Role:</strong> QA Engineering Intern / OJT (486 Practicum Hours)</div>
               <div><strong className="text-cyan-400">Education:</strong> 4th Year BSIT (Specialization in Systems Development) at De La Salle Lipa (Class of 2027)</div>
               <div><strong className="text-emerald-400">Email:</strong> johnandreiagustin12@gmail.com</div>
-              <div><strong className="text-cyan-400">GitHub:</strong> github.com/Drei-Nitsu</div>
-              <div><strong className="text-emerald-400">LinkedIn:</strong> linkedin.com/in/john-andrei-agustin-143b79386</div>
+              <div><strong className="text-cyan-400">GitHub:</strong> <a href="https://github.com/johnandreiagustin" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">github.com/johnandreiagustin</a></div>
+              <div><strong className="text-emerald-400">LinkedIn:</strong> <a href="https://linkedin.com/in/john-andrei-agustin-143b79386" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline">linkedin.com/in/john-andrei-agustin-143b79386</a></div>
               <div><strong className="text-cyan-400">QA Stack:</strong> Manual Testing, Test Case Design, Bug Reporting, Postman, Chrome DevTools, SQL Data Verification</div>
               <div><strong className="text-emerald-400">Projects:</strong> Fedelicious Wings POS (Tested), Barangay Safety Incident Reporting App (Tested)</div>
             </div>
